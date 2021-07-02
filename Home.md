@@ -9,3 +9,18 @@
 
 ## クイックスタート
 + KPMを初めて使用する場合は[こちら](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Start)をご覧ください。
+
+## 謝辞
+
+当プラグインは、以下のオープンソース、API、サービスを使用しています。
+
++ [Apache Commons/Commons IO](https://commons.apache.org/proper/commons-io/)
++ [brettwooldridge/HikariCP](https://github.com/brettwooldridge/HikariCP)
++ [G00fY2/version-compare](https://github.com/G00fY2/version-compare)
++ [P2P-Develop/PeyangSuperLibrary](https://github.com/P2P-Develop/PeyangSuperLibrary)
++ [r-clancy/PlugMan](https://github.com/r-clancy/PlugMan)
+
+---
+
++ [file.io](https://file.io/)
++ [JitPack](https://jitpack.io/)
