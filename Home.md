@@ -6,3 +6,6 @@
 + 依存関係の解決機能を有しており`plugin.yml`に記述された依存関係がプラグインインストール時に自動でインストールされます。
 + プラグイン名の別名を自分で作成することができ、リモートで同期することが可能です。
 + [apt](https://salsa.debian.org/apt-team/apt)と[npm](https://github.com/npm/cli)を足して2で割ったようなコマンド操作感で、初心者でも簡単に扱うことが可能です。
+
+## クイックスタート
++ KPMを初めて使用する場合は[こちら](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Start)をご覧ください。
