@@ -10,6 +10,14 @@
 ## クイックスタート
 + KPMを初めて使用する場合は[こちら](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Start)をご覧ください。
 
+## 姉妹プロジェクト
+
++ [KPM Updater](https://github.com/TeamKun/KPMUpdater)   
+KPMを自動でアップデートします。`/kpm i u`コマンドを用いてアップデートを行ってください。
+
++ [KPM Authorization Server](https://github.com/TeamKun/KPMAuthorizeServer)\[Deprecated・非推奨\]   
+KPMの認証を簡単に行うサーバです。現在は使用されていません。
+
 ## 謝辞
 
 当プラグインは、以下のオープンソース、API、サービスを使用しています。
