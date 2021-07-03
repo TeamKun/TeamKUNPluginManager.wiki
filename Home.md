@@ -15,6 +15,7 @@
 ## クイックスタート
 + [KPMを初めて使用する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Start)
 + [エイリアスを作成する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Aliases)
++ [組織名を省略する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Omit-Organization)
 
 ## 姉妹プロジェクト
 
