@@ -12,8 +12,8 @@ Oauth keyを新しく作る場合は[こちら](https://github.com/TeamKun/TeamK
 
 ## 手順
 + 1. `config.yml`を編集します。  
-2行目
-```
-githubName: [TeamKUN, <追加したい名前>]
-```
+   2行目
+     ```
+     githubName: [TeamKUN, <追加したい名前>]
+     ```
 + 2. サーバを再起動します。
