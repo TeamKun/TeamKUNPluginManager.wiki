@@ -22,6 +22,9 @@
 + [KPM Updater](https://github.com/TeamKun/KPMUpdater)   
 KPMを自動でアップデートします。`/kpm i u`コマンドを用いてアップデートを行ってください。
 
++ [Plugin Manager Repository](https://github.com/TeamKun/PluginManagerRepository)  
+KPMのビルトインのエイリアスを定義します。TeamKunメンバであれば自由に追加することが可能です。
+
 + [KPM Authorization Server](https://github.com/TeamKun/KPMAuthorizeServer)\[Deprecated・非推奨\]   
 KPMの認証を簡単に行うサーバです。現在は使用されていません。
 
