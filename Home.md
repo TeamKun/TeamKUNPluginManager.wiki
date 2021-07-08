@@ -2,7 +2,6 @@
 
 ## 概要
 + TeamKUNPluginManagerのWikiです。
-+ 大抵のことはここに書いてあります。
 
 ## 特徴
 + TeamKUNPluginManagerは、[PlugMan](https://dev.bukkit.org/projects/plugman), [Installer](https://dev.bukkit.org/projects/plugin-installer)に並ぶ新しいプラグインマネージャです。
