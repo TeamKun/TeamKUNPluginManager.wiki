@@ -5,9 +5,9 @@
 
 ## 特徴
 + TeamKUNPluginManagerは、[PlugMan](https://dev.bukkit.org/projects/plugman), [Installer](https://dev.bukkit.org/projects/plugin-installer)に並ぶ新しいプラグインマネージャです。
-+ GitHubと連携し、リモートリポジトリのリリースからインストールを行うことが可能です。
-+ 依存関係の解決機能を有しており`plugin.yml`に記述された依存関係がプラグインインストール時に自動でインストールされます。
-+ プラグイン名の別名を自分で作成することができ、リモートで同期することが可能です。
++ GitHubと連携し、リポジトリ名だけでプラグインをインストールします。
++ プラグインの依存関係を自動で解決します。
++ クラウド\(GitHub)でプラグインに別名をつけることができます。
 + [apt](https://salsa.debian.org/apt-team/apt)と[npm](https://github.com/npm/cli)を足して2で割ったようなコマンド操作感で、初心者でも簡単に扱うことが可能です。
 + SQLiteを用いて依存関係ツリーを構築します。
 
