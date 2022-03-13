@@ -16,6 +16,7 @@
 + [エイリアスを作成する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Aliases)
 + [組織名を省略する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Omit-Organization)
 + [KPMをアップデートする](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Update-KPM)
++ [コマンド一覧](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Commands)
 
 ## 姉妹プロジェクト
 
