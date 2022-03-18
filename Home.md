@@ -17,6 +17,7 @@
 + [組織名を省略する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Omit-Organization)
 + [KPMをアップデートする](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Update-KPM)
 + [コマンド一覧](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Commands)
++ [インストールのクエリ](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Install-query)
 
 ## 姉妹プロジェクト
 
