@@ -36,6 +36,7 @@
   + 権限：`kpm.info`
 + `install <クエリ>`
   + クエリに該当するプラグインをインストールします。
+  + [クエリについて](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Install-query)
   + 権限：`kpm.install`
 + `register [トークン]`
   + GitHubのトークンを登録します。
