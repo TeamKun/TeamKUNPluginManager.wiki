@@ -12,7 +12,7 @@ GitHubアカウントを保有していない場合、KPMの使用が一部制�
 
 ## 手順
 
-#### 1. [こちら](https://github.com/TeamKun/TeamKUNPluginManager/releases)から、最新バージョンをダウンロードします。  
+#### 1. [こちら](https://github.com/TeamKun/TeamKUNPluginManager/releases/latest)から、最新バージョンをダウンロードします。  
 スクロールした先の`TeamKunPluginManager-<バージョン>.jar`をクリックするとダウンロードすることができます。
 ![Screen shot](https://github.com/TeamKun/TeamKunPluginManager/wiki/images/start/how-to-download.png)
 #### 2. jarをサーバ内の`pluins/`内に配置し、サーバを起動します。
