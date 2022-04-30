@@ -2,7 +2,7 @@
 
 ## 前提
 
-+ Authorized KPM
++ トークンが設定された TeamKUNPluginManager
 OAuth keyが既にある場合、/kpm register <OAuth key>コマンドを使用してください。  
 Oauth keyを新しく作る場合は[こちら](https://github.com/TeamKun/TeamKunPluginManager/wiki/Generate-OAuth-key)を参照してください。
 
