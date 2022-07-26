@@ -40,6 +40,12 @@ KPMの認証を簡単に行うサーバです。現在は使用されていま�
 + [P2P-Develop/PeyangSuperLibrary](https://github.com/P2P-Develop/PeyangSuperLibrary)
 + [r-clancy/PlugMan](https://github.com/r-clancy/PlugMan)
 
+## \[WIP] KPM v3
+
++ KPMのロジックを書き直したものを, KPMv3として公開することになりました。
++ 詳細は[こちら](v3-KPMv3)。
+
+
 ---
 
 + [file.io](https://file.io/)
