@@ -8,4 +8,4 @@
 
 #### KPMv3 で削除される要素
 
-+ [プラグインのインポート/エクスポート機能](v3-Import-Export)
++ [プラグインのインポート/エクスポート機能](v3-Import-Export-Attention)
