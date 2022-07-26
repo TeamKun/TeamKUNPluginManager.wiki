@@ -1,5 +1,9 @@
 # 名前解決のクエリ
 
+## ！！この項目は KPMv2 のクエリを説明しています！！
++ KPMv3 のクエリについては[こちら](v3/features/About-Query.md)
+
+
 ## 前提
 
 + トークンが設定された TeamKUNPluginManager
