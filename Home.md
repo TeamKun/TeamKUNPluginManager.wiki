@@ -12,7 +12,7 @@
 + SQLiteを用いて依存関係ツリーを構築します。
 
 ## クイックスタート
-+ [KPMを初めて使用する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Start)
++ [KPMを初めて使用する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/How-to-Start)
 + [エイリアスを作成する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Aliases)
 + [組織名を省略する](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Omit-Organization)
 + [KPMをアップデートする](https://github.com/TeamKun/TeamKUNPluginManager/wiki/Update-KPM)
